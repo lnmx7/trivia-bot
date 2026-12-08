@@ -2,7 +2,7 @@
 
 > /trivia play posts a question with four button answers (general, geography, science, tech). Each member answers once with a private reply, and the correct answer is revealed when time is up. 10 points per correct answer, +5 for the first, and a server leaderboard with /trivia top. The question bank is easy to extend.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/trivia-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/trivia_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/trivia-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/trivia_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -44,6 +44,6 @@ node index.js
 الأمر /trivia play ينزّل سؤال بأربع إجابات على أزرار (عامة، جغرافيا، علوم، تقنية)، كل عضو يجاوب مرة وحدة ويظهر له الرد بشكل خاص، وبعد انتهاء الوقت يكشف الإجابة الصحيحة. 10 نقاط للصح و +5 للأول، ولوحة صدارة للسيرفر بالأمر /trivia top. بنك الأسئلة سهل التعديل والزيادة.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/trivia-bot/releases)
